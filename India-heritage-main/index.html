@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Heritage Explorer - Discover India's Rich Culture</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="app">
+        <div id="auth-section" class="auth-container">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <i class="fas fa-gopuram"></i>
+                    <h1>Indian Heritage Explorer</h1>
+                    <p>Discover India's Rich Cultural Heritage</p>
+                </div>
+
+                <div id="login-form" class="auth-form">
+                    <h2>Login</h2>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="login-email">Email</label>
+                            <input type="email" id="login-email" required placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" required placeholder="Enter your password">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </form>
+                    <p class="auth-switch">Don't have an account? <a href="#" id="show-register">Register</a></p>
+
+                    <div class="demo-accounts">
+                        <h4>Demo Accounts:</h4>
+                        <div class="demo-grid">
+                            <button class="demo-btn" data-email="admin@heritage.com" data-password="admin123">
+                                <i class="fas fa-user-shield"></i> Admin
+                            </button>
+                            <button class="demo-btn" data-email="enthusiast@heritage.com" data-password="user123">
+                                <i class="fas fa-user"></i> Enthusiast
+                            </button>
+                            <button class="demo-btn" data-email="creator@heritage.com" data-password="creator123">
+                                <i class="fas fa-edit"></i> Creator
+                            </button>
+                            <button class="demo-btn" data-email="guide@heritage.com" data-password="guide123">
+                                <i class="fas fa-map-marked-alt"></i> Guide
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="register-form" class="auth-form" style="display: none;">
+                    <h2>Register</h2>
+                    <form id="registerForm">
+                        <div class="form-group">
+                            <label for="register-name">Full Name</label>
+                            <input type="text" id="register-name" required placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="register-email">Email</label>
+                            <input type="email" id="register-email" required placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="register-password">Password</label>
+                            <input type="password" id="register-password" required placeholder="Create a password">
+                        </div>
+                        <div class="form-group">
+                            <label for="register-role">Select Role</label>
+                            <select id="register-role" required>
+                                <option value="">Choose a role...</option>
+                                <option value="enthusiast">Cultural Enthusiast</option>
+                                <option value="creator">Content Creator</option>
+                                <option value="guide">Tour Guide</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Register</button>
+                    </form>
+                    <p class="auth-switch">Already have an account? <a href="#" id="show-login">Login</a></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="main-app" style="display: none;">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <i class="fas fa-gopuram"></i>
+                    <span>Indian Heritage Explorer</span>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <!-- Dynamic navigation based on role -->
+                </div>
+                <div class="nav-user">
+                    <span id="user-name"></span>
+                    <span id="user-role" class="role-badge"></span>
+                    <button id="logout-btn" class="btn btn-secondary">Logout</button>
+                </div>
+            </nav>
+
+            <main id="content-area">
+                <!-- Dynamic content based on navigation -->
+            </main>
+        </div>
+    </div>
+
+    <script src="mockAPI.js"></script>
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
